@@ -1,0 +1,46 @@
+{
+  "issues": [
+    {
+      "id": "docs-101",
+      "identifier": "DOCS-101",
+      "title": "Write README quick start",
+      "description": "Add a short quick start section that validates the workflow and shows one team run and one queue poll.",
+      "priority": 1,
+      "state": "Todo",
+      "labels": [
+        "docs",
+        "quickstart"
+      ],
+      "requested_deliverables": [
+        "README.md"
+      ],
+      "auto_run": true,
+      "created_at": "2026-03-09T09:00:00Z",
+      "updated_at": "2026-03-09T09:00:00Z"
+    },
+    {
+      "id": "docs-102",
+      "identifier": "DOCS-102",
+      "title": "Describe runtime artifacts",
+      "description": "Document the files written under <workspace.root>/_orchestrator and explain where queue state and run summaries live.",
+      "priority": 2,
+      "state": "In Progress",
+      "labels": [
+        "docs",
+        "runtime"
+      ],
+      "blocked_by": [
+        {
+          "identifier": "DOCS-101",
+          "state": "Todo"
+        }
+      ],
+      "requested_deliverables": [
+        "docs/ARCHITECTURE.md"
+      ],
+      "auto_run": true,
+      "created_at": "2026-03-09T09:30:00Z",
+      "updated_at": "2026-03-09T09:30:00Z"
+    }
+  ]
+}
